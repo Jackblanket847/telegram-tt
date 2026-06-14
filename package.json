@@ -118,7 +118,7 @@
     "stylelint-plugin-use-baseline": "^1.1.0",
     "stylelint-selector-tag-no-without-class": "^3.0.1",
     "telegraph-node": "^1.0.4",
-    "tsx": "^4.20.6",
+    "tsx": "^4.22.4",
     "typescript": "5.9.3",
     "typescript-eslint": "^8.46.4",
     "user-agent-data-types": "^0.4.2",
